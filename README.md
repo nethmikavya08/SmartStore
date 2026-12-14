@@ -1,144 +1,47 @@
-# 🏪 SmartStore – Inventory & Sales Management System
+# SmartStore – C++ Inventory & Sales Management System
 
-A C++ Console-Based Inventory and Sales Management System designed to help small store owners manage products, track sales, monitor stock levels, and view business performance efficiently.
+A console-based portfolio project built with C++17. It helps a small shop manage products, stock and sales.
 
----
+## Features
+- Add, view, search, update and delete products (CRUD)
+- Record sales and automatically reduce stock
+- Prevent sales when stock is insufficient
+- View sales history with date and totals
+- Business dashboard: product count, stock units, stock value and sales revenue
+- Low-stock report (5 or fewer items)
+- Save data in local text files so records remain after closing the program
+- Input validation for common invalid values
 
-## 📌 About the Project
+## Concepts demonstrated
+Object-oriented programming, structures, classes, vectors, functions, file handling, input validation, searching, calculations and modular source files.
 
-**SmartStore** is a simple inventory and sales management application developed using C++. It provides essential features for managing store operations through a menu-driven console interface.
+## Requirements
+- C++ compiler supporting C++17 (g++ recommended)
+- VS Code (optional)
 
-The system allows users to manage product information, record sales transactions, track available stock, and monitor business performance through a business dashboard.
-
-## ✨ Key Features
-
-### 📦 Product Management
-- Add new products.
-- View all available products.
-- Search products using Product ID.
-- Update existing product details.
-- Delete products.
-
-### 💰 Sales Management
-- Record new sales transactions.
-- Automatically calculate total sales amounts.
-- Automatically update product stock after a sale.
-- View complete sales history.
-
-### 📊 Business Dashboard
-- View total product types.
-- Check total available stock units.
-- Calculate current stock value.
-- View total sales revenue.
-- Check the number of recorded sales.
-- Monitor low-stock products.
-
-### ⚠️ Low-Stock Report
-- Identify products with 5 or fewer items.
-- Monitor stock availability.
-- Display products that need restocking.
-
-### 💾 Data Management
-- Save product information in `products.txt`.
-- Save sales records in `sales.txt`.
-- Load previously saved data when the application starts.
-- Maintain records using file handling.
-
-## 🛠️ Technologies Used
-
-- **Programming Language:** C++
-- **Concepts:** Object-Oriented Programming (OOP)
-- **Data Structures:** Vectors and Structures
-- **File Handling:** Text File Storage
-- **Libraries:** iostream, iomanip, fstream, sstream, vector, algorithm, chrono
-
-## 📂 Project Structure
-
-```text
-SmartStore/
-│
-├── main.cpp
-├── Store.h
-├── Store.cpp
-├── products.txt
-├── sales.txt
-└── README.md
-```
-
-## ⚙️ How to Run the Project
-
-### Step 1: Clone the Repository
+## Compile and run
+Open a terminal in this folder and run:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
-```
-
-### Step 2: Open the Project Folder
-
-```bash
-cd SmartStore
-```
-
-### Step 3: Compile the Program
-
-```bash
-g++ main.cpp Store.cpp -o SmartStore
-```
-
-### Step 4: Run the Application
-
-**Windows:**
-```bash
-.\SmartStore.exe
-```
-
-**Linux / macOS:**
-```bash
+g++ -std=c++17 -Wall -Wextra -pedantic main.cpp Store.cpp -o SmartStore
 ./SmartStore
 ```
 
-*Note: Make sure a C++ compiler (such as GCC) is installed.*
+On Windows PowerShell:
 
-## 🖥️ Main Menu
-
-```text
-============================================
-       SMARTSTORE - INVENTORY & SALES
-============================================
-1. Add product
-2. View all products
-3. Search product
-4. Update product
-5. Delete product
-6. Record a sale
-7. View sales history
-8. Business dashboard
-9. Low-stock report
-0. Save and exit
---------------------------------------------
-Enter your choice:
+```powershell
+g++ -std=c++17 -Wall -Wextra -pedantic main.cpp Store.cpp -o SmartStore.exe
+.\SmartStore.exe
 ```
 
-## 🎯 Learning Outcomes
+The program creates `products.txt` and `sales.txt` in the current working directory. Keep these files with the program to retain your data.
 
-Through this project, I practiced and improved my knowledge of:
+## Suggested portfolio description
+**SmartStore – Inventory & Sales Management System (C++):** Developed a console-based shop management application using OOP and file handling. Implemented product CRUD operations, sales processing, automatic stock updates, sales history, low-stock alerts and a business dashboard.
 
-- C++ Programming
-- Object-Oriented Programming
-- Classes and Objects
-- Functions and Structures
-- Vectors and Data Management
-- File Handling
-- Input Validation
-- Problem-Solving Skills
-
-## 👩‍💻 Developer
-
-**Nethmi Kavya Gunawardhana**
-
-BICT Undergraduate  
-University of Vavuniya, Sri Lanka
-
----
-
-⭐ If you find this project interesting, feel free to explore the repository!
+## Future improvements
+- Add user login and role-based access
+- Export reports to CSV
+- Add monthly sales analysis and best-selling product reports
+- Connect to a database such as MySQL
+- Build a graphical user interface

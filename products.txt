@@ -1,0 +1,2 @@
+1|Chair|Furniture|50000|5
+2|Wireless Mouse|Electronics|4000|10
